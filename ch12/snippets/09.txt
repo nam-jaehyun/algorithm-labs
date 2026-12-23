@@ -1,0 +1,3 @@
+laptop 00  lamp 10  large 11
+lava 011  lens 0100  lid 0101
+240 bits

@@ -1,0 +1,4 @@
+6 lava
+11 lamp
+17 desk
+22 lamp

@@ -1,0 +1,2 @@
+mod_inv(17, 60) = 53, check 17*53 mod 60 = 1
+mod_inv(4, 6) = -1

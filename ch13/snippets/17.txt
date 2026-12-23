@@ -1,0 +1,3 @@
+bound at root = 36.0
+use_bound=1 best=32 states=10
+use_bound=0 best=32 states=14

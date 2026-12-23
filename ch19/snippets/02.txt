@@ -1,0 +1,2 @@
+found at 5
+comparisons = 21

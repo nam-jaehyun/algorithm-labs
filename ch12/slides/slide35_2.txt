@@ -1,0 +1,5 @@
+def codes(t, code=''):
+    if isinstance(t, str):
+        return {t: code}
+    return (codes(t[0], code + '0')
+            | codes(t[1], code + '1'))

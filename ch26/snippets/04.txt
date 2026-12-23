@@ -1,0 +1,3 @@
+approx: 8 spots: A B C D E F G H
+exhaustive: 35 covers, minimum 5, 9 minimum covers
+size-5 subsets that cover: 9 of 56

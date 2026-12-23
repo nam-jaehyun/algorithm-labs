@@ -1,0 +1,3 @@
+found: 3 9
+found: 5 7
+visited states = 20 (full tree 31)

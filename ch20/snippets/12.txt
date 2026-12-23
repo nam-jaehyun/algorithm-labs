@@ -1,0 +1,6 @@
+Z = 8 0 4 0 2 0 0 0
+P = "lamp"
+match at 11
+P = "lala"
+match at 0
+match at 2

@@ -1,0 +1,3 @@
+ABDEFGHC: length 52, <= 55? yes
+ABCDEFGH: length 62, <= 55? no
+ABDEFGHB: not a tour -> no

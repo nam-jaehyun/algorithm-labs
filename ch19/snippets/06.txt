@@ -1,0 +1,4 @@
+in : lava lava
+     lava lamp lava lamp
+out: found at 10
+     found at 20

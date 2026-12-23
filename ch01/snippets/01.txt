@@ -1,0 +1,6 @@
+FindMax(A, n):
+  max ← A[0]
+  for i ← 1 to n-1:
+    if A[i] > max:
+      max ← A[i]
+  return max

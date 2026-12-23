@@ -1,0 +1,7 @@
+long long gcd_naive(long long a, long long b) {
+    long long d = a < b ? a : b;   /* 작은 수부터 */
+    for (; d > 1; d--)
+        if (a % d == 0 && b % d == 0)
+            return d;
+    return 1;
+}

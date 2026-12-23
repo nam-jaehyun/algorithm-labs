@@ -1,0 +1,11 @@
+init    h(s)=4 e(s)=-9 e(a)=5 e(b)=4 queue a b
+relabel a        h(a)=1
+push    a->b 2   saturating    e(a)=3 e(b)=6
+push    a->t 2   saturating    e(a)=1 e(t)=2
+relabel a        h(a)=5
+push    a->s 1   nonsaturating e(a)=0 e(s)=-8
+relabel b        h(b)=1
+push    b->t 4   saturating    e(b)=2 e(t)=6
+relabel b        h(b)=5
+push    b->s 2   nonsaturating e(b)=0 e(s)=-6
+max flow = 6

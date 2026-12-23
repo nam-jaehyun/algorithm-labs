@@ -1,0 +1,12 @@
+5 + 9 -> 14
+12 + 14 -> 26
+18 + 24 -> 42
+26 + 32 -> 58
+42 + 58 -> 100
+laptop  00    2
+lens    0100  4
+lid     0101  4
+lava    011   3
+lamp    10    2
+large   11    2
+total 240 bits, fixed 300 bits

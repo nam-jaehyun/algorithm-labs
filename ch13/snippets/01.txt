@@ -1,0 +1,8 @@
+backtrack(state):
+  if 완성(state):
+    기록(state); return
+  for 후보 c in 다음_선택지(state):
+    if 유망한가(state, c):
+      state에 c 추가
+      backtrack(state)
+      state에서 c 제거   # 되돌리기

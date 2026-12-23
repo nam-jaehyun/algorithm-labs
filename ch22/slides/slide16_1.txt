@@ -1,0 +1,4 @@
+long long lcm(long long a, long long b) {
+    /* 먼저 나눠 넘침을 줄인다 */
+    return a / gcd(a, b) * b;
+}

@@ -1,0 +1,2 @@
+components: A B D E C F G H 
+count = 2

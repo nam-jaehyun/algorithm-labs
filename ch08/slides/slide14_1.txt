@@ -1,0 +1,11 @@
+key = 37
+step 1: lo=0 hi=7 mid=3 a[3]=14 < 37 → lo=4
+step 2: lo=4 hi=7 mid=5 a[5]=29 < 37 → lo=6
+step 3: lo=6 hi=7 mid=6 a[6]=37 == 37 → return 6
+ 
+key = 40
+step 1: lo=0 hi=7 mid=3 a[3]=14 < 40 → lo=4
+step 2: lo=4 hi=7 mid=5 a[5]=29 < 40 → lo=6
+step 3: lo=6 hi=7 mid=6 a[6]=37 < 40 → lo=7
+step 4: lo=7 hi=7 mid=7 a[7]=41 > 40 → hi=6
+lo=7 > hi=6 → return -1

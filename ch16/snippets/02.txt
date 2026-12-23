@@ -1,0 +1,12 @@
+E-F  1 take
+D-E  2 take
+A-B  3 take
+F-H  4 take
+G-H  5 take
+F-G  6 skip
+D-F  7 skip
+E-G  8 skip
+A-C  9 take
+C-E 10 take
+B-D 11 skip
+total = 34

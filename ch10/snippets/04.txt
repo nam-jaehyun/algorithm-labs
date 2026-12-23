@@ -1,0 +1,4 @@
+item 3 taken:   32 != 22, w 5 -> 2
+item 2 skipped: 12 == 12
+item 1 taken:   12 != 0, w 2 -> 0
+taken: item 1 + item 3 (5kg, 32)

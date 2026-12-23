@@ -1,0 +1,10 @@
+L = [10 14 29 37]   R = [5 13 22 41]
+10 vs 5   → take 5   out: 5
+10 vs 13  → take 10  out: 5 10
+14 vs 13  → take 13  out: 5 10 13
+14 vs 22  → take 14  out: 5 10 13 14
+29 vs 22  → take 22  out: 5 10 13 14 22
+29 vs 41  → take 29  out: 5 10 13 14 22 29
+37 vs 41  → take 37  out: 5 10 13 14 22 29 37
+L empty → copy 41
+out = [5 10 13 14 22 29 37 41]

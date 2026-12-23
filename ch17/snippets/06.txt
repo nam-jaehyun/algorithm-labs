@@ -1,0 +1,4 @@
+1  A-B-D-F-H      +2  total 2
+2  A-C-E-F-H      +3  total 5
+3  A-C-E-G-H      +2  total 7
+max flow 7

@@ -1,0 +1,10 @@
+start | tour length (min)
+A | 52
+B | 58
+C | 52
+D | 52
+E | 58
+F | 58
+G | 52
+H | 63
+MST preorder tour: length 62

@@ -1,0 +1,7 @@
+solve(P):
+    if P is small enough:          # base case
+        return solveDirectly(P)    # conquer directly
+    split P into P1, P2, ... Pa    # divide
+    for each Pi:
+        Si = solve(Pi)             # recurse
+    return combine(S1, S2, ... Sa) # combine

@@ -1,0 +1,4 @@
+match B at (5,5)
+match A at (3,4)
+match C at (2,2)
+LCS = CAB, length 3

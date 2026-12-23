@@ -1,0 +1,5 @@
+n= 4 solutions=     2 states=      17
+n= 6 solutions=     4 states=     153
+n= 8 solutions=    92 states=    2057
+n=10 solutions=   724 states=   35539
+n=12 solutions= 14200 states=  856189

@@ -1,0 +1,4 @@
+A 0  B 4  C 1  D 4
+(no negative cycle)
+X->Y->Z->W->X:
+negative cycle found

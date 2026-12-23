@@ -1,0 +1,6 @@
+bool is_prime_slow(uint64_t n) {
+    if (n < 2) return false;
+    for (uint64_t d = 2; d < n; d++)
+        if (n % d == 0) return false;
+    return true;
+}

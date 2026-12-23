@@ -1,0 +1,4 @@
+/* 위험: (lo + hi) / 2 */
+int mid = lo + (hi - lo) / 2; /* safe */
+if (a[mid] < key) lo = mid + 1;
+else if (a[mid] > key) hi = mid - 1;

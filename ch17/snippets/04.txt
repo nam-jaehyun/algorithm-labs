@@ -1,0 +1,5 @@
+1  A-B-D-E-F-G-H  +2  total 2
+2  A-C-E-D-F-H    +2  total 4  reverse E->D
+3  A-C-E-F-H      +1  total 5
+4  A-C-E-G-F-H    +2  total 7  reverse G->F
+max flow 7
